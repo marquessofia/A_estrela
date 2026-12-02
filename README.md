@@ -72,7 +72,7 @@ A busca A* utiliza:
 - a heurística `h(n)`;
 - o valor `f(n) = g(n) + h(n)`.
 
-O objetivo é testado quando o nó é retirado da fronteira. Assim, o algoritmo não para no primeiro caminho encontrado, e sim no caminho de menor custo.
+O objetivo é testado quando o nó é retirado da fronteira. Assim, o algoritmo não para no primeiro caminho encontrado, e sim no caminho de menor custo. 
 
 ## Referência
 
